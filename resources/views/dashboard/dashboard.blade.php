@@ -28,7 +28,7 @@
 
     <div class="mb-1">
       <h4 class="fw-bold text-dark mb-1">{{ optional($organization)->organization_name ?: 'Dashboard' }}</h4>
-      <p class="text-muted fs-5">Welcome to ReloWork — {{ optional($organization)->organization_name ?: 'Your Organization' }}</p>
+      <p class="text-muted fs-5">Welcome to Reliowork — {{ optional($organization)->organization_name ?: 'Your Organization' }}</p>
       <hr class="mt-2 mb-2">
     </div>
 

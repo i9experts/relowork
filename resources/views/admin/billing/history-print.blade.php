@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Billing History | ReloWork</title>
+    <title>Billing History | Reliowork</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -186,7 +186,7 @@
     </div>
 
     <div class="footer">
-        © {{ date('Y') }} ReloWork — All Rights Reserved.
+        © {{ date('Y') }} Reliowork — All Rights Reserved.
     </div>
 </div>
 

@@ -22,7 +22,7 @@
                             </span>
                             <small class="text-muted">Logo</small>
                           @else
-                            <span class="brand-name text-dark" style="font-size:22px; font-weight:700;">ReloWork</span>
+                            <span class="brand-name text-dark" style="font-size:22px; font-weight:700;">Reliowork</span>
                           @endif
                         </a>
                       </div>

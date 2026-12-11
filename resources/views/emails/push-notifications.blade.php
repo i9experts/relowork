@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Push Notifications | ReloWork</title>
+    <title>Push Notifications | Reliowork</title>
 </head>
 <body style="margin:0; padding:0; background:#f0f2f5; font-family:'Inter', Arial, sans-serif;">
 <table width="100%" cellpadding="0" cellspacing="0" style="padding:40px 0;">
@@ -25,18 +25,18 @@
                         <div style="text-align:center; margin-top:24px;">
                             <a href="{{ $actionUrl ?? route('cms.dashboard.index') }}" style="display:inline-block; padding:12px 32px; background:#005bea; color:#ffffff; font-size:15px; font-weight:600; border-radius:999px; text-decoration:none; box-shadow:0 4px 15px rgba(0,91,234,0.35);">Open Dashboard</a>
                         </div>
-                        <p style="margin-top:30px; font-size:13px; color:#999; text-align:center;">JazakAllah,<br><strong>Team ReloWork</strong></p>
+                        <p style="margin-top:30px; font-size:13px; color:#999; text-align:center;">JazakAllah,<br><strong>Team Reliowork</strong></p>
                     </td>
                 </tr>
                 <tr>
                     <td style="background:#f9fafc; padding:25px 45px; text-align:center; font-size:15px; color:#555;">
-                        <p style="margin:0;">Need help? Our support team is here for you 🤝<br><strong>support@relowork.com</strong></p>
+                        <p style="margin:0;">Need help? Our support team is here for you 🤝<br><strong>support@reliowork.com</strong></p>
                     </td>
                 </tr>
                 <tr>
                     <td style="background:#eceff3; padding:18px 40px; text-align:center; font-size:12px; color:#777;">
                         <p style="margin:0;">If you didn’t request this email, please ignore it.</p>
-                        <p style="margin:6px 0 0;">© {{ date('Y') }} ReloWork — All Rights Reserved.</p>
+                        <p style="margin:6px 0 0;">© {{ date('Y') }} Reliowork — All Rights Reserved.</p>
                     </td>
                 </tr>
             </table>

@@ -43,3 +43,16 @@ it('renders every guest page through the shared layout', function (string $url) 
     'reset password' => ['/password/reset/some-token?email=a@example.com'],
     'organization register' => ['/organization/register'],
 ]);
+
+it('shows the real organization address on the registration form', function () {
+    config(['app.url' => 'https://api.reliowork.com']);
+
+    $this->get('/organization/register')
+        ->assertOk()
+        ->assertSee('.api.reliowork.com')
+        ->assertDontSee('relowork.com');
+});
+
+it('spells the brand Reliowork on guest pages', function (string $url) {
+    $this->get($url)->assertOk()->assertDontSee('ReloWork');
+})->with(['/', '/login', '/forgot-password', '/organization/register']);
