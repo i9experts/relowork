@@ -19,6 +19,7 @@ class PasswordResetController extends Controller
 
         $host = request()->getHost();
         $parts = explode('.', $host);
+        $subdomain = null;
 
         if (app()->environment('local')) {
             // {subdomain}.localhost
@@ -88,6 +89,7 @@ class PasswordResetController extends Controller
 
         $host = $request->getHost();
         $parts = explode('.', $host);
+        $subdomain = null;
 
         if (app()->environment('local')) {
             if (count($parts) === 2 && $parts[1] === 'localhost') {
