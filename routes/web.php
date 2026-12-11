@@ -38,8 +38,20 @@ Route::get('/', function () {
         return redirect()->route('cms.dashboard.index');
     }
 
-    // Warna login page dikhayein
-    return redirect()->route('login');
+    // Organization address (org subdomain or ?subdomain=) -> straight to that org's login
+    $host = request()->getHost();
+    if (app()->environment('local')) {
+        $onTenantHost = str_ends_with($host, '.localhost');
+    } else {
+        $baseHost = parse_url(config('app.url'), PHP_URL_HOST) ?: 'api.reliowork.com';
+        $onTenantHost = str_ends_with($host, '.'.$baseHost);
+    }
+    if ($onTenantHost || request()->filled('subdomain')) {
+        return redirect()->route('login', request()->only('subdomain'));
+    }
+
+    // Base address -> public landing page
+    return view('landing');
 })->name('root');
 
 // Public organization registration (pehla step) - bina login ke accessible

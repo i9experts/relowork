@@ -1,58 +1,8 @@
-<!DOCTYPE html>
+@extends('layouts.guest')
 
-<html lang="en">
-<head>
-  <head>
-  <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+@section('title', 'Login page')
 
-  <title>Login page</title>
-
-  @php($__settings = isset($organization) && $organization ? \App\Models\Setting::where('organization_id', $organization->id)->first() : null)
-  @if($__settings && $__settings->favicon_path)
-    <link href="{{ asset('storage/'.$__settings->favicon_path) }}" rel="shortcut icon" />
-  @else
-    <link href="{{ url('assets/images/logo/favicon.png') }}" rel="shortcut icon" />
-  @endif
-
-  <!-- GOOGLE FONTS -->
-  <link href="https://fonts.googleapis.com/css?family=Karla:400,700|Roboto" rel="stylesheet">
-  <link href="{{ url('assets/plugins/material/css/materialdesignicons.min.css') }}" rel="stylesheet" />
-  <link href="{{ url('assets/plugins/simplebar/simplebar.css') }}" rel="stylesheet" />
-
-  <!-- PLUGINS CSS STYLE -->
-  <link href="{{ url('assets/plugins/nprogress/nprogress.css') }}" rel="stylesheet" />
-  
-  <!-- MONO CSS -->
-  <link id="main-css-href" rel="stylesheet" href="{{ url('assets/css/style.css') }}" />
-
-  
-
-
-  <!--
-    HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries
-  -->
-  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-  <!--[if lt IE 9]>
-    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-  <![endif]-->
-  <script src="{{ url('assets/plugins/nprogress/nprogress.js') }}"></script>
-
-  <style>
-    .gradient-header {
-      /* background: linear-gradient(135deg, var(--primary), var(--secondary)); */
-      background-color: var(--secondary);
-      height: 6px;
-      width: 100%;
-      border-radius: 10px 10px 0 0;
-    }
-  </style>
-</head>
-
-</head>
-  <body class="bg-light-gray" id="body">
+@section('content')
           <div class="container d-flex align-items-center justify-content-center" style="min-height: 100vh">
           <div class="d-flex flex-column justify-content-between">
             <div class="row justify-content-center">
@@ -154,6 +104,4 @@
         });
       })();
     </script>
-
-</body>
-</html>
+@endsection
