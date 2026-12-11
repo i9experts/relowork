@@ -1,6 +1,6 @@
 @extends('layouts.guest')
 
-@section('title', 'Verify Organization Email | ReloWork')
+@section('title', 'Verify Organization Email | Reliowork')
 
 @push('styles')
   <style>
@@ -38,7 +38,7 @@
           <div class="card-body px-5 pb-5 pt-4">
 
             <div class="text-center mb-4">
-              <img src="{{ url('assets/images/logo/relowork-dark-logo.png') }}" alt="ReloWork"
+              <img src="{{ url('assets/images/logo/relowork-dark-logo.png') }}" alt="Reliowork"
                 style="width:200px; height:auto; display:block; margin:0 auto 20px;">
               <h3 class="text-dark fw-bold mb-1" style="font-size:26px;">Verify Your Email</h3>
               <p class="text-muted mb-2" style="font-size:15px;">

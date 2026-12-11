@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Team ReloWork</title>
+    <title>Team Reliowork</title>
 
 </head>
 
@@ -25,7 +25,7 @@
                 <tr>
                     <td style="padding:24px 32px 10px; text-align:center;">
                         <h1 style="margin:0; color:#222; font-size:26px; font-weight:700;">
-                            ReloWork – Organization Verification
+                            Reliowork – Organization Verification
                         </h1>
                         <p style="margin:8px 0 0; color:#6c757d; font-size:14px;">
                             Lets set up your organization and get started.
@@ -42,7 +42,7 @@
                         </p>
 
                         <p>
-                            We’re excited to welcome you to <strong>ReloWork</strong>.  
+                            We’re excited to welcome you to <strong>Reliowork</strong>.  
                             To proceed with your account setup, please verify your organization using the OTP below:
                         </p>
 
@@ -65,7 +65,7 @@
                         </p>
 
                         <p style="font-size:18px; font-weight:700; text-align:center; margin:6px 0 0; color:#111;">
-                            {{ $organization->domain }}.relowork.com
+                            {{ $organization->domain }}.{{ parse_url(config('app.url'), PHP_URL_HOST) ?: 'api.reliowork.com' }}
                         </p>
 
                         <!-- Button -->
@@ -82,7 +82,7 @@
                     <td style="background:#f9fafc; padding:25px 45px; text-align:center; font-size:15px; color:#555;">
                         <p style="margin:0;">
                             Need help? Our support team is here for you 🤝<br>
-                            <strong>support@relowork.com</strong>
+                            <strong>support@reliowork.com</strong>
                         </p>
                     </td>
                 </tr>
@@ -94,7 +94,7 @@
                             If you didn’t request this email, please ignore it.
                         </p>
                         <p style="margin:6px 0 0;">
-                            © {{ date('Y') }} ReloWork — All Rights Reserved.
+                            © {{ date('Y') }} Reliowork — All Rights Reserved.
                         </p>
                     </td>
                 </tr>

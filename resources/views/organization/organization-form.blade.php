@@ -13,8 +13,8 @@
           <div class="card-body px-5 pb-5 pt-4">
 
           <div class="text-center mb-4">
-              <img src="{{ url('assets/images/logo/relowork-dark-logo.png') }}" alt="ReloWork" style="width:250px; height:auto; display:block; margin:0 auto 20px;">
-              <h4 class="text-dark fw-bold mb-1">Welcome to ReloWork!</h4>
+              <img src="{{ url('assets/images/logo/relowork-dark-logo.png') }}" alt="Reliowork" style="width:250px; height:auto; display:block; margin:0 auto 20px;">
+              <h4 class="text-dark fw-bold mb-1">Welcome to Reliowork!</h4>
               <p class="text-muted fw-bold mb-1">Let’s set up your organization and get started.</p>
           </div>
 
@@ -41,7 +41,7 @@
                   <input type="text" name="domain" id="domain" class="form-control" value="{{ old('domain') }}" placeholder="">
                   <small class="text-muted">
                     Your organization subdomain:
-                    @php $suffix = app()->environment('local') ? '.localhost' : '.relowork.com'; @endphp
+                    @php $suffix = app()->environment('local') ? '.localhost' : '.'.(parse_url(config('app.url'), PHP_URL_HOST) ?: 'api.reliowork.com'); @endphp
                     <strong><span id="domain-preview">example</span>{{ $suffix }}</strong>
                   </small>
 
