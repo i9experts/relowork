@@ -6,6 +6,15 @@ it('redirects www to the bare domain, keeping path and query', function () {
         ->assertRedirect('https://reliowork.com/login?subdomain=acme');
 });
 
+it('keeps https in the www redirect behind the hosting proxy', function () {
+    $this->withHeaders([
+        'X-Forwarded-Proto' => 'https',
+        'X-Forwarded-Port' => '443',
+    ])->get('http://www.reliowork.com/')
+        ->assertStatus(301)
+        ->assertRedirect('https://reliowork.com/');
+});
+
 it('builds https asset links when the proxy says the request was https', function () {
     \App\Models\Organization::create([
         'registration_number' => 'REG-H1',

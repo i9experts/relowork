@@ -90,7 +90,8 @@ return Application::configure(basePath: dirname(__DIR__))
         // Railway (and most hosts) terminate HTTPS at a proxy; trust it so
         // generated URLs use https and the real client IP is seen.
         $middleware->trustProxies(at: '*');
-        $middleware->prepend(\App\Http\Middleware\RedirectWwwToApex::class);
+        // Appended (not prepended) so it runs after TrustProxies and sees https.
+        $middleware->append(\App\Http\Middleware\RedirectWwwToApex::class);
 
         $middleware->appendToGroup('web', InactiveLogout::class);
         $middleware->appendToGroup('web', TenantContextMiddleware::class);
