@@ -87,6 +87,11 @@ return Application::configure(basePath: dirname(__DIR__))
         })->dailyAt('03:00');
     })
     ->withMiddleware(function (Middleware $middleware): void {
+        // Railway (and most hosts) terminate HTTPS at a proxy; trust it so
+        // generated URLs use https and the real client IP is seen.
+        $middleware->trustProxies(at: '*');
+        $middleware->prepend(\App\Http\Middleware\RedirectWwwToApex::class);
+
         $middleware->appendToGroup('web', InactiveLogout::class);
         $middleware->appendToGroup('web', TenantContextMiddleware::class);
         $middleware->appendToGroup('web', \App\Http\Middleware\EnsureModelBelongsToTenant::class);
